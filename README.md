@@ -1,9 +1,55 @@
-This is a memory game. 
-The starting file is starting.html
-It will ask for nickname and then the instructions would popup. 
-Read all the instructions carefully to have a better clearity on game. 
-All the instructions about scores are provided in instructions. 
-There are three categories in this game ie. easy,medium and hard and it also has a timer.(easy.js,medium.js,difficult.js and their respective html files) 
-There are Congrats.html and gameover.html files for ending and displaying of game scores (scores.js)
-All images of games are in assets folder Audios of game are in audio folder make sure to give browers the autoplay of sounds permission to enable hearing the game sounds chrome://settings/content/sound add url of http://127.0.0.1:5500/ca2/starting.html and allow it. It should work.
-Also output video is provided  link   "https://www.loom.com/share/28ac23cfa3fe483abad50c2fc838bcba?sid=828f2f24-d690-45b8-9026-250614cb2b36"
+# Fruit Memory Game
+
+A tropical-themed browser memory game featuring colorful fruit cards, matching challenges, progressive combo scoring and local high scores. Originally developed as an educational web development project and subsequently redesigned.
+
+**Live demo (after GitHub Pages deployment):** [Fruit Memory Game](https://saloni-1919.github.io/Memory-Game/)
+
+## Features
+
+- Three difficulty levels with shuffled fruit pairs.
+- Timed challenges and relaxed play without a countdown.
+- Score, moves, matching progress, accuracy and completion time.
+- Combo bonuses, pause/resume and restart controls.
+- Local high scores separated by difficulty and mode.
+- Responsive layout, keyboard-operable cards and synthesized sound effects.
+
+## Difficulty Levels
+
+| Level | Cards | Pairs | Time limit |
+| --- | ---: | ---: | ---: |
+| Easy | 8 | 4 | 30 seconds |
+| Medium | 16 | 8 | 60 seconds |
+| Hard | 32 | 16 | 120 seconds |
+
+## Scoring
+
+A successful match earns 10 points multiplied by the current consecutive-match count, capped at 5×. Incorrect matches deduct 2 points (minimum score of zero) and reset the combo. Completed games qualify for local high scores.
+
+## Technology Stack
+
+HTML5, CSS3, vanilla JavaScript, SVG, Web Audio API and Local Storage.
+
+## Project Structure
+
+```text
+Memory-Game/
+├── index.html
+├── style.css
+├── game.js
+├── foliage.svg
+└── README.md
+```
+
+## Assets and Privacy
+
+The tropical background uses locally authored SVG foliage and CSS gradients. Fruit cards use native Unicode emoji rendered by the device; their appearance varies across platforms. Sound effects are synthesized in the browser. No downloaded photographs, audio recordings, third-party fonts or external libraries are required. Nicknames and high scores remain in browser storage; there is no server-side leaderboard.
+
+## Acknowledgments
+
+Inspired by the classic memory matching game and developed from an educational project. The redesigned version does not use the previous image or audio files.
+
+## Author
+
+**Saloni Nathani**
+
+[GitHub](https://github.com/saloni-1919) · [LinkedIn](https://www.linkedin.com/in/saloninathani) · [Portfolio](https://saloni-1919.github.io/saloni-portfolio/)
