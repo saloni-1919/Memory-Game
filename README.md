@@ -2,7 +2,7 @@
 
 A tropical-themed browser memory game featuring colorful fruit cards, matching challenges, progressive combo scoring and local high scores. Originally developed as an educational web development project and subsequently redesigned.
 
-**Live demo ** [Fruit Memory Game](https://saloni-1919.github.io/Memory-Game/)
+ [Fruit Memory Game](https://saloni-1919.github.io/Memory-Game/)
 
 ## Features
 
