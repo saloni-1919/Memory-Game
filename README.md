@@ -2,7 +2,7 @@
 
 A tropical-themed browser memory game featuring colorful fruit cards, matching challenges, progressive combo scoring and local high scores. Originally developed as an educational web development project and subsequently redesigned.
 
-**Live demo (after GitHub Pages deployment):** [Fruit Memory Game](https://saloni-1919.github.io/Memory-Game/)
+**Live demo ** [Fruit Memory Game](https://saloni-1919.github.io/Memory-Game/)
 
 ## Features
 
@@ -43,10 +43,6 @@ Memory-Game/
 ## Assets and Privacy
 
 The tropical background uses locally authored SVG foliage and CSS gradients. Fruit cards use native Unicode emoji rendered by the device; their appearance varies across platforms. Sound effects are synthesized in the browser. No downloaded photographs, audio recordings, third-party fonts or external libraries are required. Nicknames and high scores remain in browser storage; there is no server-side leaderboard.
-
-## Acknowledgments
-
-Inspired by the classic memory matching game and developed from an educational project. The redesigned version does not use the previous image or audio files.
 
 ## Author
 
